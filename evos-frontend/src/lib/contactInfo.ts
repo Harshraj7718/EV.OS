@@ -11,8 +11,8 @@ export const toWhatsAppHref = (phone: string, message?: string): string => {
 };
 
 export const COMPANY_ADDRESS_LINES = [
-  'Plot No. A4, Logix Technova,',
-  'B-320, Sector-132,',
-  'Noida, Gautam Buddha Nagar,',
-  'Uttar Pradesh - 201304',
+  'Booklynkev, Tower-01, 1016,',
+  'Assotech Business Cresterra,',
+  'Sector 135, Noida, Gautam Budha Nagar,',
+  'Uttar Pradesh - 201301',
 ];
