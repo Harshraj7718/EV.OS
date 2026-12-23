@@ -1,5 +1,5 @@
 export type PlanId = 'Starter' | 'Growth' | 'Enterprise' | 'Custom';
-export type LeadInterest = 'Investor' | 'Rider' | 'Business' | 'Other';
+export type LeadInterest = 'Investor' | 'Rider' | 'Business' | 'Franchise' | 'Other';
 export type PaymentStatus = 'created' | 'paid' | 'failed';
 export type BankTransferStatus = 'pending_review' | 'verified' | 'rejected';
 

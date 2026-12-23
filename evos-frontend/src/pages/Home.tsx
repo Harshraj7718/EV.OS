@@ -20,6 +20,11 @@ const InvestmentPlansSection = lazy(() =>
     default: m.InvestmentPlansSection,
   }))
 );
+const FocoFranchiseSection = lazy(() =>
+  import('@/components/sections/FocoFranchiseSection').then((m) => ({
+    default: m.FocoFranchiseSection,
+  }))
+);
 const RiderSection = lazy(() =>
   import('@/components/sections/RiderSection').then((m) => ({ default: m.RiderSection }))
 );
@@ -73,6 +78,7 @@ export const Home = () => {
         <WhyEvOS />
         <InvestorSection />
         <InvestmentPlansSection />
+        <FocoFranchiseSection />
         <RiderSection />
         <BusinessSection />
         <PlatformFlow />

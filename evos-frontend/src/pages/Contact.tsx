@@ -31,7 +31,7 @@ import { loadSalesmax } from '@/lib/salesmax';
 
 gsap.registerPlugin(useGSAP);
 
-const INTEREST_OPTIONS: LeadFormValues['interest'][] = ['Investor', 'Rider', 'Business', 'Other'];
+const INTEREST_OPTIONS: LeadFormValues['interest'][] = ['Investor', 'Rider', 'Business', 'Franchise', 'Other'];
 
 const SOCIALS = [
   {

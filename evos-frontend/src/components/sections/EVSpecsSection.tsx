@@ -75,7 +75,7 @@ export const EVSpecsSection = () => {
   return (
     <section
       id="ev-specs"
-      className="border-y border-border bg-muted/30 py-24 sm:py-32"
+      className="overflow-x-clip border-y border-border bg-muted/30 py-24 sm:py-32"
       ref={containerRef}
     >
       <div className="container">

@@ -18,7 +18,7 @@ export const leadFormSchema = z.object({
     .trim()
     .min(2, 'City must be at least 2 characters')
     .max(100, 'City must be at most 100 characters'),
-  interest: z.enum(['Investor', 'Rider', 'Business', 'Other'], {
+  interest: z.enum(['Investor', 'Rider', 'Business', 'Franchise', 'Other'], {
     required_error: 'Please select what you are interested in',
   }),
   budget: z.string().trim().max(100).optional(),

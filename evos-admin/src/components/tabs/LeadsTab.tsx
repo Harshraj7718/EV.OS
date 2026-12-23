@@ -6,7 +6,7 @@ import { Pagination } from '@/components/Pagination';
 import { api, getErrorMessage } from '@/lib/api';
 import { Lead, LeadInterest } from '@/types';
 
-const INTERESTS: LeadInterest[] = ['Investor', 'Rider', 'Business', 'Other'];
+const INTERESTS: LeadInterest[] = ['Investor', 'Rider', 'Business', 'Franchise', 'Other'];
 
 export function LeadsTab() {
   const [page, setPage] = useState(1);

@@ -45,7 +45,7 @@ export const StakeholderSection = ({
   const { openModal } = useLeadModal();
 
   return (
-    <section id={id} className="py-24 sm:py-32">
+    <section id={id} className="overflow-x-clip py-24 sm:py-32">
       <div className="container">
         <div
           className={cn(

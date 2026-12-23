@@ -34,7 +34,7 @@ export const PrivacyPolicy = () => {
           <ul className="ml-5 list-disc space-y-2">
             <li>
               <span className="font-medium text-foreground">Contact and lead information</span> —
-              name, email address, phone number, city, your interest (Investor, Rider, Business, or
+              name, email address, phone number, city, your interest (Investor, Rider, Business, Franchise, or
               Other), budget, and any message you submit through our lead capture form.
             </li>
             <li>

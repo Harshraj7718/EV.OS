@@ -1,4 +1,4 @@
-export type LeadInterest = 'Investor' | 'Rider' | 'Business' | 'Other';
+export type LeadInterest = 'Investor' | 'Rider' | 'Business' | 'Franchise' | 'Other';
 
 export interface ILead {
   name: string;

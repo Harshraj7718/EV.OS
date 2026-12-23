@@ -2,6 +2,8 @@ export const COMPANY_EMAIL = 'Booklynkev@gmail.com';
 
 export const PHONE_NUMBERS = ['+91 99342 72425', '+91 86375 03871'];
 
+export const FOCO_PHONE = '+91 72507 16105';
+
 export const toTelHref = (phone: string): string => `tel:${phone.replace(/[^\d+]/g, '')}`;
 
 export const toWhatsAppHref = (phone: string, message?: string): string => {

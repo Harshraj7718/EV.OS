@@ -33,7 +33,7 @@ const leadSchema = new Schema<ILeadDocument>(
     interest: {
       type: String,
       required: [true, 'Interest is required'],
-      enum: ['Investor', 'Rider', 'Business', 'Other'],
+      enum: ['Investor', 'Rider', 'Business', 'Franchise', 'Other'],
     },
     budget: {
       type: String,

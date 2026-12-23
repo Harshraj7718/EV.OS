@@ -27,7 +27,7 @@ const PARTNER_LOGOS = [
 
 export const DeliveryEcosystemSection = () => {
   return (
-    <section className="relative w-full py-16 sm:py-20">
+    <section className="relative w-full overflow-x-clip py-16 sm:py-20">
       <div
         aria-hidden="true"
         className={cn(

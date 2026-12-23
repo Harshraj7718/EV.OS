@@ -24,7 +24,7 @@ import { useLeadModal } from '@/context/LeadModalContext';
 import { leadFormDefaultValues, leadFormSchema, type LeadFormValues } from '@/lib/validation/lead.schema';
 import { apiClient, getApiErrorMessage } from '@/lib/api';
 
-const INTEREST_OPTIONS: LeadFormValues['interest'][] = ['Investor', 'Rider', 'Business', 'Other'];
+const INTEREST_OPTIONS: LeadFormValues['interest'][] = ['Investor', 'Rider', 'Business', 'Franchise', 'Other'];
 
 export const LeadCaptureModal = () => {
   const { isOpen, defaultInterest, closeModal } = useLeadModal();

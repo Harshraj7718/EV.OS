@@ -23,7 +23,7 @@ export const createLeadSchema = z.object({
       .trim()
       .min(2, 'City must be at least 2 characters')
       .max(100, 'City must be at most 100 characters'),
-    interest: z.enum(['Investor', 'Rider', 'Business', 'Other'], {
+    interest: z.enum(['Investor', 'Rider', 'Business', 'Franchise', 'Other'], {
       required_error: 'Interest is required',
       invalid_type_error: 'Interest must be one of Investor, Rider, Business, Other',
     }),
@@ -36,7 +36,7 @@ export const listLeadsSchema = z.object({
   query: z.object({
     page: z.coerce.number().int().positive().optional(),
     limit: z.coerce.number().int().positive().max(100).optional(),
-    interest: z.enum(['Investor', 'Rider', 'Business', 'Other']).optional(),
+    interest: z.enum(['Investor', 'Rider', 'Business', 'Franchise', 'Other']).optional(),
   }),
 });
 
