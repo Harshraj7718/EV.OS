@@ -12,7 +12,7 @@ import {
   Wrench,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { SectionHeading } from '@/components/shared/SectionHeading';
+import { FocoBanner } from '@/components/shared/FocoBanner';
 import { useLeadModal } from '@/context/LeadModalContext';
 import { cn } from '@/lib/utils';
 import { COMPANY_EMAIL, FOCO_PHONE, toTelHref } from '@/lib/contactInfo';
@@ -24,7 +24,8 @@ const MODELS = [
     investment: '₹70 lakh',
     monthly: '₹4,90,000',
     yearly: '₹58.8 lakh a year',
-    area: '1,800–2,500 sq ft',
+    area: '2,200–2,500 sq ft',
+    setup: '45 days',
     perScooter: '₹4,900',
     total: '₹2.94 crore',
     payback: '14.3 months',
@@ -38,7 +39,8 @@ const MODELS = [
     investment: '₹1.4 crore',
     monthly: '₹10,50,000',
     yearly: '₹1.26 crore a year',
-    area: '3,500–4,000 sq ft',
+    area: '4,500–5,000 sq ft',
+    setup: '45 days',
     perScooter: '₹5,250',
     total: '₹6.3 crore',
     payback: '13.3 months',
@@ -73,7 +75,11 @@ const ROLES = [
 
 const FLOW = [
   { icon: IndianRupee, title: 'You invest', text: '₹70 lakh or ₹1.4 crore, based on the model' },
-  { icon: Building2, title: 'We set up the hub', text: 'Site, staff and scooters are made ready' },
+  {
+    icon: Building2,
+    title: 'We set up the hub',
+    text: 'Site, staff and scooters are made ready in 45 days',
+  },
   { icon: Users, title: 'Riders lease scooters', text: 'We manage the riders and the fleet' },
   { icon: Check, title: 'You get paid', text: '₹4,90,000 or ₹10,50,000 every month' },
 ];
@@ -82,13 +88,14 @@ const NEXT_STEPS = [
   { icon: Bike, title: 'Pick a model', text: '100 or 200 scooters' },
   { icon: MapPin, title: 'Show the space', text: 'Share your location and its area' },
   { icon: FileSignature, title: 'Sign', text: 'One 5-year FOCO agreement' },
-  { icon: Wrench, title: 'We launch', text: 'BookLynk EV sets up and operates' },
+  { icon: Wrench, title: 'We launch', text: 'BookLynk EV sets up in 45 days and operates' },
 ];
 
 const COMPARISON = [
   ['EV scooters', 'scooters'],
   ['Investment', 'investment'],
   ['Area required', 'area'],
+  ['Setup time', 'setup'],
   ['Return every month', 'monthly'],
   ['Return per scooter, per month', 'perScooter'],
   ['Total return over 5 years', 'total'],
@@ -122,17 +129,13 @@ const StepGrid = ({ steps }: { steps: typeof FLOW }) => (
   </ol>
 );
 
-export const FocoFranchiseSection = () => {
+export const FocoFranchiseSection = ({ showBanner = true }: { showBanner?: boolean }) => {
   const { openModal } = useLeadModal();
 
   return (
-    <section id="foco-franchise" className="py-24 sm:py-32">
+    <section id="foco-franchise" className={cn('pb-24 sm:pb-32', showBanner && 'pt-24 sm:pt-32')}>
       <div className="container space-y-20">
-        <SectionHeading
-          eyebrow="FOCO Franchise"
-          title="Own the fleet. We run it."
-          description="Franchise Owned, Company Operated models for electric scooters. You own the franchise, BookLynk EV operates it."
-        />
+        {showBanner && <FocoBanner href="/franchise" />}
 
         <div className="mx-auto grid max-w-5xl gap-6 lg:grid-cols-2">
           {MODELS.map((model, index) => (
@@ -165,6 +168,7 @@ export const FocoFranchiseSection = () => {
                   ['Investment', model.investment],
                   ['Fleet', `${model.scooters} EV scooters`],
                   ['Area required', model.area],
+                  ['Setup time', model.setup],
                   ['Contract', '5 years'],
                 ].map(([label, value]) => (
                   <div key={label} className="flex justify-between gap-4">
@@ -315,7 +319,7 @@ export const FocoFranchiseSection = () => {
           </p>
         </motion.div>
 
-        <div>
+        <div id="foco-contact" className="scroll-mt-24">
           <h3 className="mb-8 text-center font-display text-2xl font-bold sm:text-3xl">
             Choose your model and talk to us
           </h3>

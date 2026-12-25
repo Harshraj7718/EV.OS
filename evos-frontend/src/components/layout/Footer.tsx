@@ -12,6 +12,7 @@ const QUICK_LINKS = [
   { label: 'Blog', href: '/blogs' },
   { label: 'Resources', href: '/resources' },
   { label: 'Testimonials', href: '/testimonials' },
+  { label: 'Franchise', href: '/franchise' },
 ];
 
 const SOCIALS = [

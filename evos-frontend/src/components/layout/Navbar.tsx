@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { label: 'Investors', href: '/investors' },
   { label: 'Riders', href: '/riders' },
   { label: 'Business', href: '/business' },
+  { label: 'Franchise', href: '/franchise' },
   { label: 'Blog', href: '/blogs' },
   { label: 'Resources', href: '/resources' },
   { label: 'Testimonials', href: '/testimonials' },

@@ -17,6 +17,9 @@ const About = lazy(() => import('@/pages/About').then((m) => ({ default: m.About
 const Investors = lazy(() => import('@/pages/Investors').then((m) => ({ default: m.Investors })));
 const Riders = lazy(() => import('@/pages/Riders').then((m) => ({ default: m.Riders })));
 const Business = lazy(() => import('@/pages/Business').then((m) => ({ default: m.Business })));
+const Franchise = lazy(() =>
+  import('@/pages/Franchise').then((m) => ({ default: m.Franchise }))
+);
 const FAQ = lazy(() => import('@/pages/FAQ').then((m) => ({ default: m.FAQ })));
 const Blogs = lazy(() => import('@/pages/Blogs').then((m) => ({ default: m.Blogs })));
 const Resources = lazy(() => import('@/pages/Resources').then((m) => ({ default: m.Resources })));
@@ -76,6 +79,7 @@ function App() {
                   <Route path="/investors" element={<Investors />} />
                   <Route path="/riders" element={<Riders />} />
                   <Route path="/business" element={<Business />} />
+                  <Route path="/franchise" element={<Franchise />} />
                   <Route path="/faq" element={<FAQ />} />
                   <Route path="/blogs" element={<Blogs />} />
                   <Route path="/resources" element={<Resources />} />
